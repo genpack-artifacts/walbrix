@@ -83,9 +83,11 @@
         "virtual/dist-kernel":null,
         "app-emulation/qemu":null,
         "media-libs/mesa":null,
+        "media-libs/venus-protocol":null,
         "dev-util/mesa_clc":null,
         "media-libs/virglrenderer":null,
         "app-crypt/gocryptfs":null,
+        "app-backup/borgbackup":null, // 1.4.6_rc1: msgpack<=1.2.4 needed to coexist with pip's msgpack>=1.2.4
         "net-analyzer/snort":null,
         "net-fs/ksmbd-tools": null,
         "sys-fs/bcachefs-tools": null,
