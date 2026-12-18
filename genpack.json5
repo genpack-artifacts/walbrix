@@ -83,7 +83,7 @@
         "virtual/dist-kernel":null,
         "app-emulation/qemu":null,
         "media-libs/mesa":null,
-        "media-libs/venus-protocol":null,
+        "media-libs/venus-protocol":null, // mesa[video_cards_virgl,vulkan]
         "dev-util/mesa_clc":null,
         "media-libs/virglrenderer":null,
         "app-crypt/gocryptfs":null,
